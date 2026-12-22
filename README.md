@@ -8,6 +8,8 @@ I'm a software engineer based in Mexico City. I work with C#, .NET, and SQL, wit
 
 [Equipment Maintenance](https://github.com/PeterAlatorre/equipment-maintenance) is a .NET and SQLite demo for tracking equipment, scheduling maintenance, and spotting overdue work with sample data.
 
+[Serverless Orders API](https://github.com/PeterAlatorre/aws-serverless-orders-dotnet) is a .NET 10 REST API for fictional orders using API Gateway, Lambda, and DynamoDB. GitHub Actions verifies that concurrent retries create just one order using SAM and DynamoDB Local.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/pedro-alatorre-galvan/)
