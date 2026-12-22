@@ -6,6 +6,8 @@ I'm open to remote roles in AI Automation, AI Integration, and Applied AI.
 
 ## Featured projects
 
+[AI Automation & Integration Portfolio](https://github.com/users/PeterAlatorre/projects/1) tracks public pull requests for AI evaluation, AWS event processing, and the engineering skills walkthrough.
+
 [AI-Assisted Engineering Workflow](https://github.com/PeterAlatorre/ai-assisted-engineering-workflow) brings together three reusable skills for implementation and documentation, PR review, and validation with a Product Owner handoff. It includes two case studies with public PRs and test evidence.
 [Ticket Triage API](https://github.com/PeterAlatorre/aws-ticket-triage) is a C#/.NET REST API that classifies support tickets with Claude on Amazon Bedrock and saves results in SQL Server. Tested end to end in AWS CloudShell with synthetic tickets. The repository also includes reproducible classification evaluations and privacy-conscious metrics.
 
